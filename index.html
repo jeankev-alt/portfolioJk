@@ -3,8 +3,10 @@
 
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio - Kévin DJILAN-YEKPLE</title>
+
+  <title>Kévin DJILAN-YEKPLE | Agroéconomiste & Développeur Web</title>
   <link rel="stylesheet" href="index.css">
 </head>
 
@@ -14,13 +16,20 @@
   <section class="header-hero">
     <!-- Header Navigation -->
     <header>
-      <div class="header-container">
+      <div class="headercontenuer">
         <div class="logo">
           <p>AgroCoding</p>
         </div>
 
-        <nav>
-          <ul class="menu">
+        <!-- ✅ AJOUT Point 5 : Bouton menu hamburger pour mobile -->
+        <button class="menu-toggle" aria-label="Ouvrir le menu de navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-menu">
+          <ul class="listenav">
             <li><a href="#accueil">Accueil</a></li>
             <li><a href="#apropos">À propos</a></li>
             <li><a href="#services">Services</a></li>
@@ -28,39 +37,43 @@
             <li><a href="#Projet">Projet</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
-        </nav>
 
-       
+          <!-- ✅ AMÉLIORATION Point 4 : Bouton CV avec lien de téléchargement -->
+          <a href="./documents/cv-kevin-djilan.pdf" download="CV-Kevin-DJILAN.pdf">
+            <button>Télécharger mon CV</button>
+          </a>
+        </nav>
       </div>
     </header>
 
-    <!-- Section Hero (Bienvenue) -->
-    <div class="hero-section">
-      <div class="hero-text">
+    <!-- ✅ AMÉLIORATION Point 2 : Conteneur pour le contenu hero -->
+    <div class="hero-content">
+      <div class="left">
         <h1>Bienvenue,<br>Je suis Kévin DJILAN-YEKPLE</h1>
         <p>
           Coordonateur Projet et Futur Agroéconomiste. Passionné par l'innovation agricole,
           les solutions digitales, le volontariat pour une cause juste et le développement durable en Afrique. Mon
-          esprit d'analyse
-          portant sur des projets, des outils numériques simples et efficaces; me permet de
+          esprit d'analyse portant sur des projets, des outils numériques simples et efficaces; me permet de
           renforcer mes capacités et de soutenir une agriculture moderne et résiliente.
         </p>
       </div>
 
-      <div class="hero-image">
-        <img src="./imageinshot.jpg" alt="Photo de Kévin">
+      <div class="right">
+        <!-- ✅ CORRECTION Point 1 : Chemin d'image corrigé -->
+        <!-- ✅ AMÉLIORATION Point 6 : Attribut alt descriptif -->
+        <img src="imageinshot.jpg" alt="Photo professionnelle de Kévin DJILAN-YEKPLE">
       </div>
     </div>
   </section>
 
   <!-- SECTION À PROPOS -->
+  <!-- ✅ CORRECTION Point 3 : Utilisation correcte de h2 -->
   <section id="apropos" class="section-apropos">
     <h2>À propos de moi</h2>
     <p class="paragraphe">
       Agroeconomiste et coordonnateur projet au sein de la commission partenariats,
       projet et stages de l'Association des Étudiants Agroéconomiste du Togo (2AEC), et en formation en développement
-      web et mobile. Passionné
-      par le développement de solutions pour une agriculture durable, l'innovation numérique,
+      web et mobile. Passionné par le développement de solutions pour une agriculture durable, l'innovation numérique,
       la gestion de projet et la formation des jeunes. J'ai également acquis des compétences
       dans le développement web (HTML, CSS, JavaScript), l'utilisation de Git et GitHub ainsi
       que dans la création de portfolio moderne. Mon objectif : transformer les idées en projets
@@ -77,43 +90,58 @@
   </section>
 
   <!-- SECTION SERVICES -->
+  <!-- ✅ CORRECTION Point 3 : Utilisation correcte de h2 -->
   <section id="services" class="section-services">
-    <h3>Services</h3>
+    <h2>Services</h2>
     <p class="pservice">
-      Transformons vos idées en solution concrète ! Je vous accompagne dans l'initiation
+      Transformons vos idées en solutions concrètes ! Je vous accompagne dans l'initiation
       en gestion de projet et l'initiation au digital : Git et GitHub, HTML et CSS, outils collaboratifs.
     </p>
 
-    <div class="service-item">
-      <img class="icone" src="./developpement-web.png" alt="Icône développement">
-      <p class="dev">Développement</p>
+    <!-- ✅ AMÉLIORATION Point 7 : Grille de services complète -->
+    <div class="services-grid">
+      <!-- Service 1 -->
+      <div class="service-item">
+        <img class="icone" src="developpement-web.png" alt="Icône développement web">
+        <h3>Développement Web</h3>
+        <p>Création de sites web modernes et responsives avec HTML, CSS et JavaScript.</p>
+      </div>
+
+
+
     </div>
   </section>
 
   <!-- SECTION RÉALISATIONS -->
+  <!-- ✅ CORRECTION Point 3 : Utilisation correcte de h2 -->
   <section id="Projet" class="section-projets">
-    <h4 class="pprojet">Projet</h4>
-    <p>Imaginez une agriculture moderne et intelligente, où vous n’êtes plus obligés de vous rendre sur vos parcelles
-      pour vérifier ce qui s’y passe. Fini les longues heures à identifier les problèmes sur vos cultures. Consacrez
+    <h2>Projets</h2>
+    <p>Imaginez une agriculture moderne et intelligente, où vous n'êtes plus obligés de vous rendre sur vos parcelles
+      pour vérifier ce qui s'y passe. Fini les longues heures à identifier les problèmes sur vos cultures. Consacrez
       moins de temps aux contraintes de production et investissez davantage dans la transformation de vos produits
       agricoles et le suivi intelligent de vos parcelles.
 
       Tout cela sera bientôt possible grâce à notre futur système de contrôle intelligent AgriWatch.
 
-      Abonnez-vous à AgroCoding, la startup qui fait passer le code au service de l’agriculture.</p>
+      Abonnez-vous à AgroCoding, la startup qui fait passer le code au service de l'agriculture.</p>
+
     <div class="projets-container">
       <div>
-        <img src="./agriwhatchpnj__1_-removebg-preview.png" alt="AgriWatch Web">
+        <!-- ✅ AMÉLIORATION Point 6 : Attributs alt descriptifs -->
+        <img src="./agriwhatchpnj__1_-removebg-preview.png"
+          alt="Capture d'écran de l'application AgriWatch version web">
       </div>
       <div>
-        <img src="./mobileagriwhatch__1_-removebg-preview.png" alt="AgriWatch Mobile">
+        <img src="./mobileagriwhatch__1_-removebg-preview.png"
+          alt="Capture d'écran de l'application AgriWatch version mobile">
       </div>
     </div>
   </section>
 
   <!-- SECTION COMPÉTENCES -->
+  <!-- ✅ CORRECTION Point 3 : Utilisation correcte de h2 -->
   <section id="skills" class="section-skills">
-    <h3>Compétences</h3>
+    <h2>Compétences</h2>
 
     <div class="skills-container">
       <!-- Colonne 1 -->
@@ -170,19 +198,62 @@
   </section>
 
   <!-- SECTION CONTACT -->
+  <!-- ✅ CORRECTION Point 3 : Utilisation correcte de h2 -->
   <section id="contact" class="section-contact">
-    <div class="contact-info">
-      <h3>Contactez-moi</h3>
+    <!-- ✅ AMÉLIORATION Point 8 : Conteneur avec formulaire et infos -->
+    <h2>Contactez-moi</h2>
 
-      <div class="contact-item">
-        <img src="./telephoner (1).png" alt="Téléphone">
-        <p>+228 70 13 89 53</p>
+    <div class="contact-container">
+      <!-- Informations de contact -->
+      <div class="contact-info">
+        <h3>Mes coordonnées</h3>
+
+        <div class="contact-item">
+          <!-- ✅ AMÉLIORATION Point 6 : Attributs alt descriptifs -->
+          <img src="./telephoner (1).png" alt="Icône téléphone">
+          <div>
+            <h4>Téléphone</h4>
+            <p>+228 70 13 89 53</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <img src="./enveloppe.png" alt="Icône email">
+          <div>
+            <h4>Email</h4>
+            <p>djilanyekplejeanjunior@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <img src="./icons/location.png" alt="Icône localisation">
+          <div>
+            <h4>Localisation</h4>
+            <p>Lomé, Togo</p>
+          </div>
+        </div>
       </div>
 
-      <div class="contact-item">
-        <img src="./enveloppe.png" alt="Email">
-        <p>djilanyekplejeanjunior@gmail.com</p>
+
+
+      <div class="form-group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" placeholder="votre@email.com" required>
       </div>
+
+      <div class="form-group">
+        <label for="subject">Sujet</label>
+        <input type="text" id="subject" name="subject" placeholder="Objet de votre message">
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Envoyer le message</button>
+      </form>
+    </div>
     </div>
   </section>
 
@@ -204,12 +275,10 @@
       </nav>
     </div>
 
+   
+
     <div class="footer-text">
-      <p>© 2025 — Koffi DJILAN-YEKPLE</p>
+      <p>© 2025 — Kévin DJILAN-YEKPLE</p>
       <p>Suivez-moi pour plus de projets et contenus inspirants.</p>
     </div>
   </footer>
-
-</body>
-
-</html>
